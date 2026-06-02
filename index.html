@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B1D51">
+
+  <title>Solar Locações | Locação de Contêineres Personalizados em Londrina - PR</title>
+  <meta name="description" content="Locação de contêineres personalizados em Londrina e região. Escritórios, alojamentos, banheiros e lojas em contêiner. +10 anos de experiência. Solicite seu orçamento!">
+  <meta name="keywords" content="locação de contêineres, contêineres Londrina, contêiner escritório, contêiner alojamento, contêiner banheiro, contêiner loja, contêiner barbearia, Solar Locações">
+  <meta name="author" content="Solar Locações">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://solarlocacoes.com.br/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://solarlocacoes.com.br/">
+  <meta property="og:title" content="Solar Locações | Locação de Contêineres Personalizados em Londrina - PR">
+  <meta property="og:description" content="Contêineres personalizados para obras, negócios e eventos. +10 anos de experiência em Londrina e região. Solicite seu orçamento!">
+  <meta property="og:image" content="assets/img/galeria.png">
+  <meta property="og:site_name" content="Solar Locações">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://solarlocacoes.com.br/">
+  <meta name="twitter:title" content="Solar Locações | Locação de Contêineres Personalizados em Londrina - PR">
+  <meta name="twitter:description" content="Contêineres personalizados para obras, negócios e eventos. +10 anos de experiência em Londrina e região.">
+  <meta name="twitter:image" content="assets/img/galeria.png">
+
+  <link rel="icon" type="image/png" href="assets/img/logo-solar.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-solar.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"></noscript>
+
+  <link rel="preload" as="image" href="assets/img/galeria.png" fetchpriority="high">
+
+  <style>
+    :root{--navy:#0B1D51;--navy-hover:#091642;--navy-dark:#07153D;--yellow:#FFD100;--yellow-hover:#E5BC00;--white:#FFFFFF;--gray-light:#F7F8FA;--gray-medium:#6B7280;--gray-border:#E5E7EB;--black-soft:#1A1A2E;--radius:8px;--transition:all .3s ease;--shadow-sm:0 2px 8px rgba(11,29,81,.08);--shadow-md:0 8px 24px rgba(11,29,81,.12);--shadow-lg:0 12px 32px rgba(11,29,81,.16);--shadow-yellow:0 4px 16px rgba(255,209,0,.35)}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.6;color:var(--black-soft);background:var(--white);overflow-x:hidden}
+    img{max-width:100%;height:auto;display:block}
+    a{color:inherit;text-decoration:none}
+    button{font-family:inherit;cursor:pointer;border:none;background:none}
+    .yellow-bar-top{position:fixed;top:0;left:0;right:0;height:3px;background:var(--yellow);z-index:1001}
+    .header{position:fixed;top:3px;left:0;right:0;background:var(--navy);z-index:1000;transition:var(--transition);box-shadow:0 2px 12px rgba(0,0,0,.15)}
+    .header-inner{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{display:flex;align-items:center;gap:10px}
+    .logo img{height:64px;width:auto}
+    .logo-fallback{color:var(--white);font-family:'Poppins',sans-serif;font-weight:800;font-size:20px;letter-spacing:-.3px}
+    .logo-fallback span{color:var(--yellow)}
+    .nav-desktop{display:none}
+    .nav-desktop ul{display:flex;gap:28px;list-style:none}
+    .nav-desktop a{color:var(--white);font-weight:500;font-size:15px;position:relative;padding:4px 0;transition:var(--transition)}
+    .nav-desktop a::after{content:"";position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--yellow);transition:var(--transition)}
+    .nav-desktop a:hover{color:var(--yellow)}
+    .nav-desktop a:hover::after{width:100%}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:var(--radius);font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;letter-spacing:.3px;text-transform:uppercase;transition:var(--transition);cursor:pointer;white-space:normal;line-height:1.3;max-width:100%;text-align:center;word-break:break-word}
+    .btn-primary{background:var(--yellow);color:var(--navy);box-shadow:var(--shadow-yellow)}
+    .btn-primary:hover{background:var(--yellow-hover);transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,209,0,.5)}
+    .btn-secondary{background:var(--navy);color:var(--white)}
+    .btn-secondary:hover{background:var(--yellow);color:var(--navy)}
+    .btn-outline{background:transparent;color:var(--white);border:2px solid var(--white)}
+    .btn-outline:hover{background:var(--white);color:var(--navy)}
+    .btn-lg{padding:16px 32px;font-size:15px}
+    .menu-toggle{display:flex;flex-direction:column;gap:5px;padding:8px;background:transparent;border:none}
+    .menu-toggle span{display:block;width:26px;height:3px;background:var(--white);border-radius:2px;transition:var(--transition)}
+    .menu-toggle.active span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+    .menu-toggle.active span:nth-child(2){opacity:0}
+    .menu-toggle.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+    .hero{position:relative;min-height:90vh;padding:130px 0 80px;overflow:hidden;background:var(--navy) url('assets/img/galeria.png') center/auto 80% no-repeat}
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,29,81,.92) 0%,rgba(11,29,81,.75) 55%,rgba(11,29,81,.35) 100%);z-index:1}
+    .hero-inner{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+    .hero-text{max-width:640px}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:var(--navy);padding:8px 18px;border-radius:999px;font-weight:700;font-size:13px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:24px;font-family:'Poppins',sans-serif}
+    .hero h1{font-family:'Poppins',sans-serif;font-weight:800;font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;color:var(--white);margin-bottom:20px;letter-spacing:-.5px}
+    .hero h1 .highlight{color:var(--yellow);display:inline-block;position:relative}
+    .hero p{font-size:clamp(1rem,2vw,1.15rem);color:rgba(255,255,255,.9);margin-bottom:32px;max-width:540px}
+    .hero-buttons{display:flex;flex-wrap:wrap;gap:14px}
+    .sun-decor{position:absolute;top:-80px;right:-80px;width:320px;height:320px;opacity:.18;z-index:1;pointer-events:none}
+  </style>
+
+  <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/style.css"></noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Solar Locações",
+    "description": "Locação de contêineres personalizados para obras, negócios e eventos em Londrina e região.",
+    "image": "assets/img/logo-solar.png",
+    "telephone": "+5543998580356",
+    "email": "container.solar@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Vinícius de Moraes, 610 - Columbia",
+      "addressLocality": "Londrina",
+      "addressRegion": "PR",
+      "postalCode": "86057-000",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -23.3045,
+      "longitude": -51.1628
+    },
+    "url": "https://solarlocacoes.com.br/",
+    "priceRange": "$$",
+    "openingHours": "Mo-Sa 08:00-18:00",
+    "sameAs": [
+      "https://www.facebook.com/construtorasolar01"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Pular para o conteúdo</a>
+
+  <div class="yellow-bar-top" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo" aria-label="Solar Locações - Página inicial">
+        <img src="assets/img/logo-solar.png" alt="Solar Locações" width="45" height="45" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="logo-fallback" style="display:none">SOLAR <span>LOCAÇÕES</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#containers">Contêineres</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Navegação mobile">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#containers">Contêineres</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Solicitar Orçamento</a>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <section id="inicio" class="hero" aria-label="Apresentação">
+      <svg class="sun-decor" viewBox="0 0 200 200" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="40" fill="#FFD100"/>
+        <g stroke="#FFD100" stroke-width="4" stroke-linecap="round">
+          <line x1="100" y1="20" x2="100" y2="45"/>
+          <line x1="100" y1="155" x2="100" y2="180"/>
+          <line x1="20" y1="100" x2="45" y2="100"/>
+          <line x1="155" y1="100" x2="180" y2="100"/>
+          <line x1="43" y1="43" x2="60" y2="60"/>
+          <line x1="140" y1="140" x2="157" y2="157"/>
+          <line x1="43" y1="157" x2="60" y2="140"/>
+          <line x1="140" y1="60" x2="157" y2="43"/>
+        </g>
+      </svg>
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="hero-badge">🏆 +10 Anos de Experiência em Londrina</span>
+          <h1><span class="highlight">Locação</span> de Contêineres de primeira qualidade PERSONALIZADOS para o seu negócio.</h1>
+          <p>Locação de escritórios, alojamentos, banheiros e lojas em contêiner. Soluções sob medida para obras, comércio e eventos em Londrina e região.</p>
+          <div class="hero-buttons">
+            <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Solicitar Orçamento
+            </a>
+            <a href="#containers" class="btn btn-outline btn-lg">Ver Nossos Contêineres</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="containers" class="containers-section" aria-label="Nossos contêineres">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">NOSSOS CONTÊINERES</h2>
+          <span class="yellow-line" aria-hidden="true"></span>
+          <p class="section-subtitle">Locação de contêineres personalizados para cada necessidade. Do canteiro de obras ao seu negócio.</p>
+        </div>
+
+        <div class="containers-grid">
+          <article class="container-card reveal">
+            <div class="card-image">
+              <img src="assets/img/galery-13.jpeg" alt="Contêiner Escritório personalizado Solar Locações" loading="lazy" width="400" height="225">
+              <span class="card-tag">Escritório</span>
+            </div>
+            <div class="card-body">
+              <h3>Contêiner Escritório</h3>
+              <p>Transforme seu ambiente de trabalho com a locação dos nossos contêineres para escritórios. Modernos, práticos e completamente adaptáveis, são a solução eficiente e sustentável para um espaço de trabalho produtivo.</p>
+              <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-secondary card-btn">Solicitar Orçamento</a>
+            </div>
+          </article>
+
+          <article class="container-card reveal">
+            <div class="card-image">
+              <img src="assets/img/alojamento-para-obras.jpg" alt="Contêiner Alojamento para canteiros de obra" loading="lazy" width="400" height="225">
+              <span class="card-tag">Alojamento</span>
+            </div>
+            <div class="card-body">
+              <h3>Contêiner Alojamento para Obras</h3>
+              <p>Alojamentos especialmente projetados para canteiros de obra. Conforto, segurança e praticidade para sua equipe descansar e render mais no dia seguinte.</p>
+              <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-secondary card-btn">Solicitar Orçamento</a>
+            </div>
+          </article>
+
+          <article class="container-card reveal">
+            <div class="card-image">
+              <img src="assets/img/almoxerifado.jpeg" alt="Contêiner Almoxarifado para armazenamento de equipamentos" loading="lazy" width="400" height="225">
+              <span class="card-tag">Almoxarifado</span>
+            </div>
+            <div class="card-body">
+              <h3>Contêiner Almoxarifado</h3>
+              <p>Locação de contêineres almoxarifado para armazenar ferramentas, equipamentos e materiais com total segurança. Solução robusta, trancada e resistente para sua obra ou empresa.</p>
+              <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-secondary card-btn">Solicitar Orçamento</a>
+            </div>
+          </article>
+
+          <article class="container-card reveal">
+            <div class="card-image">
+              <img src="assets/img/container-banheiro.png" alt="Contêiner Banheiro para obras e eventos" loading="lazy" width="400" height="225">
+              <span class="card-tag">Banheiro</span>
+            </div>
+            <div class="card-body">
+              <h3>Banheiro Cabine Avulso</h3>
+              <p>Locação de banheiros em contêiner para obras e eventos. Design moderno, funcional e higiênico, com ambiente limpo e bem equipado para demandas temporárias.</p>
+              <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-secondary card-btn">Solicitar Orçamento</a>
+            </div>
+          </article>
+
+          <article class="container-card reveal">
+            <div class="card-image">
+              <img src="assets/img/container-chuveiro-vestiario.png" alt="Contêiner Banheiro com chuveiros e vestiário completo" loading="lazy" width="400" height="225">
+              <span class="card-tag">Vestiário</span>
+            </div>
+            <div class="card-body">
+              <h3>Contêiner Banheiro / Chuveiros Vestiário</h3>
+              <p>Locação de contêineres maiores e completos, com banheiros, chuveiros e vestiário. Estrutura ideal para canteiros de obra com equipes maiores, eventos ou empresas que precisam de conforto e higiene total.</p>
+              <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-secondary card-btn">Solicitar Orçamento</a>
+            </div>
+          </article>
+
+          <article class="container-card reveal">
+            <div class="card-image">
+              <img src="assets/img/conveniencia.jpg" alt="Contêiner Loja de Conveniência personalizado" loading="lazy" width="400" height="225">
+              <span class="card-tag">Loja</span>
+            </div>
+            <div class="card-body">
+              <h3>Contêiner Loja de Conveniência / Mercado</h3>
+              <p>Inovação e praticidade para seu negócio. Espaço moderno, funcional e versátil, com agilidade na instalação e uma solução contemporânea para seus clientes.</p>
+              <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-secondary card-btn">Solicitar Orçamento</a>
+            </div>
+          </article>
+
+          <article class="container-card reveal">
+            <div class="card-image">
+              <img src="assets/img/barbearia.png" alt="Contêiner Barbearia estiloso e funcional" loading="lazy" width="400" height="225">
+              <span class="card-tag">Barbearia</span>
+            </div>
+            <div class="card-body">
+              <h3>Contêiner Barbearia</h3>
+              <p>Seu negócio em um contêiner estiloso e funcional. Layout personalizado para barbearias, com design moderno que atrai clientes e otimiza seu investimento.</p>
+              <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-secondary card-btn">Solicitar Orçamento</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="containers-footer reveal">
+          <p>Temos soluções para qualquer necessidade. <strong>Fale conosco!</strong></p>
+          <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Solicitar Orçamento Personalizado</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="rental-notice" aria-label="Aviso importante - apenas locação">
+      <div class="container">
+        <div class="rental-notice-inner reveal">
+          <div class="rental-notice-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="8" x2="12" y2="13"/>
+              <line x1="12" y1="16.5" x2="12.01" y2="16.5"/>
+            </svg>
+          </div>
+          <div class="rental-notice-text">
+            <h3>Trabalhamos exclusivamente com <span class="notice-highlight">LOCAÇÃO</span></h3>
+            <p>A Solar Locações oferece <strong>somente o serviço de aluguel</strong> de contêineres personalizados. <strong>Não realizamos venda</strong> — nossa dedicação é total ao serviço de locação para sua obra, evento ou negócio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-bar" aria-label="Nossos diferenciais">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item reveal">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg>
+            <span>Personalização Completa</span>
+          </div>
+          <div class="feature-item reveal">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <span>Entrega em Londrina e Região</span>
+          </div>
+          <div class="feature-item reveal">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>Instalação Rápida</span>
+          </div>
+          <div class="feature-item reveal">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>+10 Anos de Experiência</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="about-section" aria-label="Sobre a Solar Locações">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="assets/img/sobre.png" alt="Pátio e equipe Solar Locações em Londrina" loading="lazy" width="520" height="400">
+            <span class="yellow-corner" aria-hidden="true"></span>
+          </div>
+          <div class="about-content reveal">
+            <h2 class="section-title light">SOBRE A SOLAR LOCAÇÕES</h2>
+            <span class="yellow-line" aria-hidden="true"></span>
+            <p>Com mais de 10 anos de experiência, a Solar Locações é referência em Londrina e região na locação de contêineres personalizados. Transformamos contêineres em espaços funcionais, modernos e seguros para obras, negócios e eventos. Nosso compromisso é entregar qualidade, agilidade e um atendimento que realmente faz a diferença.</p>
+
+            <div class="pillars">
+              <div class="pillar">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFD100" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <div>
+                  <h4>Qualidade</h4>
+                  <p>Contêineres em perfeitas condições</p>
+                </div>
+              </div>
+              <div class="pillar">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                <div>
+                  <h4>Personalização</h4>
+                  <p>Adaptamos ao seu negócio</p>
+                </div>
+              </div>
+              <div class="pillar">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <div>
+                  <h4>Atendimento</h4>
+                  <p>Suporte do início ao fim</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-section" aria-label="Por que escolher um contêiner">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">POR QUE ESCOLHER UM CONTÊINER?</h2>
+          <span class="yellow-line" aria-hidden="true"></span>
+          <p class="section-subtitle">Vantagens da locação de contêineres para sua obra ou negócio.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <h3>Economia</h3>
+            <p>Custo muito menor que construção convencional. Sem desperdício de material e tempo.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <h3>Rapidez</h3>
+            <p>Instalação ágil em poucos dias. Sua estrutura pronta sem atrasos.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+            <h3>Versatilidade</h3>
+            <p>Escritório, alojamento, banheiro, loja ou o que você precisar.</p>
+          </div>
+          <div class="why-card reveal">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#FFD100" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            <h3>Sustentabilidade</h3>
+            <p>Solução reutilizável e ambientalmente responsável.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="gallery-section" aria-label="Galeria de projetos">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">NOSSOS PROJETOS</h2>
+          <span class="yellow-line" aria-hidden="true"></span>
+          <p class="section-subtitle">Veja alguns projetos de locação de contêineres que já entregamos.</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <a href="assets/img/galery-1.png" class="gallery-item reveal" aria-label="Ampliar projeto 1"><img src="assets/img/galery-1.png" alt="Projeto entregue Solar Locações 1" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-2.png" class="gallery-item reveal" aria-label="Ampliar projeto 2"><img src="assets/img/galery-2.png" alt="Projeto entregue Solar Locações 2" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-3.png" class="gallery-item reveal" aria-label="Ampliar projeto 3"><img src="assets/img/galery-3.png" alt="Projeto entregue Solar Locações 3" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-4.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 4"><img src="assets/img/galery-4.jpeg" alt="Projeto entregue Solar Locações 4" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-5.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 5"><img src="assets/img/galery-5.jpeg" alt="Projeto entregue Solar Locações 5" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-6.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 6"><img src="assets/img/galery-6.jpeg" alt="Projeto entregue Solar Locações 6" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-7.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 7"><img src="assets/img/galery-7.jpeg" alt="Projeto entregue Solar Locações 7" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-8.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 8"><img src="assets/img/galery-8.jpeg" alt="Projeto entregue Solar Locações 8" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-9.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 9"><img src="assets/img/galery-9.jpeg" alt="Projeto entregue Solar Locações 9" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-10.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 10"><img src="assets/img/galery-10.jpeg" alt="Projeto entregue Solar Locações 10" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-11.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 11"><img src="assets/img/galery-11.jpeg" alt="Projeto entregue Solar Locações 11" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-12.jpeg" class="gallery-item reveal" aria-label="Ampliar projeto 12"><img src="assets/img/galery-12.jpeg" alt="Projeto entregue Solar Locações 12" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-13.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 13"><img src="assets/img/galery-13.jpeg" alt="Projeto entregue Solar Locações 13" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-14.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 14"><img src="assets/img/galery-14.jpeg" alt="Projeto entregue Solar Locações 14" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-15.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 15"><img src="assets/img/galery-15.jpeg" alt="Projeto entregue Solar Locações 15" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-16.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 16"><img src="assets/img/galery-16.jpeg" alt="Projeto entregue Solar Locações 16" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-17.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 17"><img src="assets/img/galery-17.jpeg" alt="Projeto entregue Solar Locações 17" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-18.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 18"><img src="assets/img/galery-18.jpeg" alt="Projeto entregue Solar Locações 18" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-19.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 19"><img src="assets/img/galery-19.jpeg" alt="Projeto entregue Solar Locações 19" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-20.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 20"><img src="assets/img/galery-20.jpeg" alt="Projeto entregue Solar Locações 20" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-21.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 21"><img src="assets/img/galery-21.jpeg" alt="Projeto entregue Solar Locações 21" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-22.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 22"><img src="assets/img/galery-22.jpeg" alt="Projeto entregue Solar Locações 22" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-23.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 23"><img src="assets/img/galery-23.jpeg" alt="Projeto entregue Solar Locações 23" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-24.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 24"><img src="assets/img/galery-24.jpeg" alt="Projeto entregue Solar Locações 24" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-25.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 25"><img src="assets/img/galery-25.jpeg" alt="Projeto entregue Solar Locações 25" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-26.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 26"><img src="assets/img/galery-26.jpeg" alt="Projeto entregue Solar Locações 26" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-27.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 27"><img src="assets/img/galery-27.jpeg" alt="Projeto entregue Solar Locações 27" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-28.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 28"><img src="assets/img/galery-28.jpeg" alt="Projeto entregue Solar Locações 28" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-29.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 29"><img src="assets/img/galery-29.jpeg" alt="Projeto entregue Solar Locações 29" loading="lazy" width="400" height="300"></a>
+          <a href="assets/img/galery-30.jpeg" class="gallery-item reveal gallery-extra" aria-label="Ampliar projeto 30"><img src="assets/img/galery-30.jpeg" alt="Projeto entregue Solar Locações 30" loading="lazy" width="400" height="300"></a>
+        </div>
+
+        <div class="gallery-toggle-wrap reveal">
+          <button type="button" class="btn btn-primary btn-lg gallery-toggle" id="galleryToggle" aria-expanded="false" aria-controls="galleryGrid">
+            <span class="gallery-toggle-text">Ver mais imagens</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" aria-label="Chamada para ação">
+      <svg class="sun-decor sun-cta" viewBox="0 0 200 200" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="40" fill="#FFD100"/>
+        <g stroke="#FFD100" stroke-width="4" stroke-linecap="round">
+          <line x1="100" y1="20" x2="100" y2="45"/>
+          <line x1="100" y1="155" x2="100" y2="180"/>
+          <line x1="20" y1="100" x2="45" y2="100"/>
+          <line x1="155" y1="100" x2="180" y2="100"/>
+          <line x1="43" y1="43" x2="60" y2="60"/>
+          <line x1="140" y1="140" x2="157" y2="157"/>
+          <line x1="43" y1="157" x2="60" y2="140"/>
+          <line x1="140" y1="60" x2="157" y2="43"/>
+        </g>
+      </svg>
+      <div class="container cta-inner">
+        <h2 class="reveal">Pronto para transformar sua ideia em realidade?</h2>
+        <p class="reveal">Solicite um orçamento agora e receba atendimento personalizado.</p>
+        <div class="cta-buttons reveal">
+          <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a href="tel:+554396207777" class="btn btn-outline btn-lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Ligar — (43) 99620-7777
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact-section" aria-label="Localização e contato">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">ONDE ESTAMOS</h2>
+          <span class="yellow-line" aria-hidden="true"></span>
+          <p class="section-subtitle">Estamos em Londrina - PR. Entre em contato agora mesmo.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="contact-card reveal">
+              <div class="contact-icon whatsapp">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">WhatsApp</span>
+                <strong>(43) 99858-0356</strong>
+                <span class="contact-action">Chamar no WhatsApp →</span>
+              </div>
+            </a>
+
+            <a href="tel:+554396207777" class="contact-card reveal">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B1D51" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Telefone</span>
+                <strong>(43) 99620-7777</strong>
+                <span class="contact-action">Ligar agora →</span>
+              </div>
+            </a>
+
+            <a href="mailto:container.solar@gmail.com" class="contact-card reveal">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B1D51" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">E-mail</span>
+                <strong>container.solar@gmail.com</strong>
+                <span class="contact-action">Enviar e-mail →</span>
+              </div>
+            </a>
+
+            <a href="https://maps.app.goo.gl/wRwadfTVFgUqzyQh7" target="_blank" rel="noopener" class="contact-card reveal">
+              <div class="contact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0B1D51" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label">Endereço</span>
+                <strong>Av. Vinícius de Moraes, 610</strong>
+                <span>Columbia, Londrina - PR</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="contact-map reveal">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3663.7131719390522!2d-51.2101701!3d-23.3261634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94eb5b4dc7e87461%3A0xb7145c50b306b1b!2zU29sYXIgTG9jYcOnw6NvIGRlIENvbnTDqmluZXI!5e0!3m2!1spt-BR!2sbr!4v1777041464005!5m2!1spt-BR!2sbr"
+              width="100%"
+              height="450"
+              style="border:0;border-radius:8px;"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Localização Solar Locações de Contêiner no Google Maps">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contato-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#inicio" class="logo logo-footer">
+            <img src="assets/img/logo-solar.png" alt="Solar Locações" width="45" height="45" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+            <span class="logo-fallback" style="display:none;color:#fff">SOLAR <span style="color:#FFD100">LOCAÇÕES</span></span>
+          </a>
+          <p>Locação de contêineres personalizados para obras, negócios e eventos em Londrina e região.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/construtorasolar01" target="_blank" rel="noopener" aria-label="Facebook Solar Locações">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#containers">Contêineres</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+          <h4 style="margin-top:24px">Atendimento</h4>
+          <p>Segunda a Sábado<br>08h às 18h</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul class="footer-contacts">
+            <li><a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener">📱 WhatsApp: (43) 99858-0356</a></li>
+            <li><a href="tel:+554396207777">📞 (43) 99620-7777</a></li>
+            <li><a href="mailto:container.solar@gmail.com">✉️ container.solar@gmail.com</a></li>
+            <li><a href="https://maps.app.goo.gl/vXbJvGsd1spwGhU79" target="_blank" rel="noopener">📍 Av. Vinícius de Moraes, 610<br>Columbia, Londrina - PR</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Solar Locações. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send/?phone=554398580356&text=Ol%C3%A1%2C+gostaria+de+mais+informa%C3%A7%C3%B5es%21+%5BPor+favor%2C+enviar+essa+mensagem%5D&type=phone_number&app_absent=0" target="_blank" rel="noopener" class="whatsapp-float" id="whatsappFloat" aria-label="Fale conosco no WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-pulse" aria-hidden="true"></span>
+  </a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualizador de imagem">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imagem anterior">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Próxima imagem">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <figure class="lightbox-content">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
